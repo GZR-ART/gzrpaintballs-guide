@@ -83,6 +83,9 @@ all("[data-stage]").forEach(function(st){
 function all2(r,s){return [].slice.call(r.querySelectorAll(s))}
 // ---- sliders to try
 all("[data-try]").forEach(function(f){var i=$("input",f), o=$("output",f), fr=$(".frames",f), n=+f.dataset.n, say=f.dataset.say.split("|"); function go(){fr.style.backgroundPosition=i.value/(n-1)*100+"% 0"; o.textContent=say[i.value]; i.setAttribute("aria-valuetext",say[i.value])} i.addEventListener("input",go); go()});
+// ---- picture lists load their sheet when they come near
+(function(){var q=all("[data-img]").filter(function(e){return !e.classList.contains("minis")}), on=function(e){e.style.setProperty("--img","url("+e.dataset.img+")")};
+ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){on(e.target);io.unobserve(e.target)}})},{rootMargin:"700px"}); q.forEach(function(e){io.observe(e)})} else q.forEach(on)})();
 // ---- all materials
 var mat=$("#mat"); if(mat){
  all(".minis").forEach(function(u){u.style.setProperty("--rows",u.dataset.rows); all2(u,"li").forEach(function(l,i){l.style.setProperty("--x",i%12);l.style.setProperty("--y",Math.floor(i/12))})});

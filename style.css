@@ -128,3 +128,26 @@ code{overflow-wrap:anywhere}
 .sw{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--soft)}.sw span{min-width:58px;text-align:center}.sw i{display:block;height:36px;border-radius:7px;border:1px solid var(--rule);margin-bottom:2px}
 .looks{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin:0 0 16px}.looks figure{margin:0}.looks img{display:block;width:100%;height:auto;background:#373737;border-radius:12px;padding:8px}.looks figcaption{padding-top:6px;font-size:16px;line-height:1.4;color:var(--soft)}.looks b{display:block;color:var(--ink)}
 @media (max-width:760px){.looks{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.paint li{grid-template-columns:minmax(0,1fr);gap:12px}.paint li>img{max-width:320px}}
+/* picture lists and tables of the detailed documentation */
+.cat{list-style:none;margin:0 0 18px;padding:16px;background:var(--shelf);color:var(--shelfink);border-radius:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:18px 12px}
+.cat.big{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.cat.wide{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}.cat.small{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:14px 8px}
+.tile{display:block;aspect-ratio:var(--ar);background-image:var(--img,none);background-size:calc(var(--cols)*100%) auto;background-position:var(--x) var(--y);background-repeat:no-repeat;border-radius:6px}
+.cat b,.cat span{display:block;text-align:center;line-height:1.3}.cat b{font-size:15.5px;font-weight:600;margin-top:7px}.cat span{font-size:14px;color:#c3c4c8;margin-top:3px}
+.tris{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.tris>li{background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:12px 14px 14px}.tris p{margin:6px 0 10px;font-size:15.5px;line-height:1.45;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--shelf);color:var(--shelfink);border-radius:8px;padding:8px}.three span{display:block;text-align:center;font-size:14px;line-height:1.3;font-variant-numeric:tabular-nums}.three .tile{margin-bottom:4px}
+.scroll{overflow-x:auto;margin:0 0 18px}.ctl{width:100%;border-collapse:collapse}.ctl th,.ctl td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--rule);line-height:1.45}
+.ctl thead th{font-size:14px;color:var(--soft);font-weight:600}.ctl tbody th{font-weight:600;width:27%}.ctl .r{width:23%;color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}.ctl .t th{padding-top:20px;font:700 18px var(--head);width:auto}
+.ctl tr:target{background:var(--markbg)}
+.dots{display:inline-flex;gap:4px;vertical-align:middle;margin-right:8px}.dots i{width:20px;height:20px;border-radius:50%;border:1px solid #0003}
+.tip{background:var(--markbg);border-radius:10px;padding:10px 14px;margin:0 0 18px}
+.g{margin:18px 10px 4px;font:700 14px var(--head);color:var(--soft)}#side .g:first-of-type{margin-top:12px}
+.card h3{text-wrap:balance}.side{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:start;margin:0 0 18px}.side>*{min-width:0;margin-top:0}
+.map{margin:0 0 30px}.map h2{margin-bottom:10px}.map ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:4px 26px}.map li{padding:9px 0;border-top:1px solid var(--rule);line-height:1.4}.map li a{font-weight:600}.map li span{display:block;color:var(--soft);font-size:15.5px}
+@media(max-width:760px){.side{grid-template-columns:minmax(0,1fr)}.tris{grid-template-columns:minmax(0,1fr)}.cat{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));padding:12px;gap:14px 8px}.cat.small{grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}
+.ctl thead{display:none}.ctl tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}.ctl tbody th,.ctl td,.ctl .r{display:block;width:auto;border:0;padding:0}.ctl .r{margin-top:2px}.ctl .r:empty{display:none}.ctl tr.t{border:0;padding-bottom:0}}
+.plainlist{margin:0 0 16px;padding-left:22px}.plainlist li{margin:0 0 8px}
+
+.nums{list-style:none;margin:12px 0 0;padding:0;font-size:15px}.nums li{padding:3px 0 3px 30px;position:relative}.nums .n{position:absolute;left:0;top:4px}.ctl.two td{width:auto}
+.card>ul.cat,.card>ul.tris{max-width:none}
+@media(max-width:760px){.cat.big{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}.cat.wide{grid-template-columns:repeat(auto-fill,minmax(136px,1fr))}}
