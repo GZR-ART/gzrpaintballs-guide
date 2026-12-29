@@ -117,3 +117,14 @@ main{padding:18px 16px 50px}.card{padding:20px 16px}.haspic{display:block}.haspi
 @media (max-width:560px){body{font-size:16.5px}.brand span{display:none}.cards{gap:12px}.cards a{padding:12px 10px 10px}.shelf{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));padding:12px;gap:12px 8px}.ball{font-size:14px}.stage{padding:18px 12px 14px}.pickrow button{padding:0 10px;font-size:14px}.find{position:static}}
 @media print{.top,#side,.pn,.next{display:none}.wrap{display:block}.card{break-inside:avoid;border:0;padding:0}}
 code{overflow-wrap:anywhere}
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:36px;align-items:center;margin:0 0 44px}.why .film img{margin:0}.why p{max-width:60ch}
+@media (max-width:900px){.why{grid-template-columns:minmax(0,1fr);gap:16px}}
+/* a rock, step by step */
+.film img{display:block;width:100%;max-width:1040px;height:auto;border-radius:12px;background:#373737;margin:0 0 16px}
+.tries.one{grid-template-columns:minmax(0,440px)}.tries.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),440px))}.try.ring{background:#373737}.try.ring .frames{max-width:360px}
+.paint{list-style:none;margin:0;padding:0}.paint li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:center;padding:18px 0;border-top:1px solid var(--rule)}.paint li>img{width:100%;height:auto;background:#373737;border-radius:12px;padding:12px}
+.paint h3{margin:0 0 6px;font-size:21px;text-wrap:balance}.paint .no{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 8px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:17px;margin-right:6px}.paint p{margin:0 0 10px;max-width:62ch}.paint .where{color:var(--soft);font-size:16px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--soft)}.sw span{min-width:58px;text-align:center}.sw i{display:block;height:36px;border-radius:7px;border:1px solid var(--rule);margin-bottom:2px}
+.looks{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin:0 0 16px}.looks figure{margin:0}.looks img{display:block;width:100%;height:auto;background:#373737;border-radius:12px;padding:8px}.looks figcaption{padding-top:6px;font-size:16px;line-height:1.4;color:var(--soft)}.looks b{display:block;color:var(--ink)}
+@media (max-width:760px){.looks{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.paint li{grid-template-columns:minmax(0,1fr);gap:12px}.paint li>img{max-width:320px}}
